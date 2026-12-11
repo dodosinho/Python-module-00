@@ -1,4 +1,4 @@
-def ft_water_reminder():
+def ft_water_reminder() -> None:
     number = int(input("days since last watering: "))
     if number > 2:
         print("Water the plants!")

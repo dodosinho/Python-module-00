@@ -1,4 +1,4 @@
-def ft_plant_age():
+def ft_plant_age() -> None:
     number = int(input("Enter plant age in days: "))
     if number > 60:
         print("Plant is ready to harvest!")
